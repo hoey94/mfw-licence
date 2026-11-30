@@ -19,7 +19,7 @@ BRAND_GROUP_PURPOSE = (
     "③ 行业自动化案例分享"
 )
 
-BRAND_CONTACT = "QQ群： 816990018 TG： https://t.me/+EuiLdL3BQrJkNmI9 shop: https://shop.yihao.de"
+BRAND_CONTACT = "QQ群： 816990018 TG： https://t.me/+EuiLdL3BQrJkNmI9 shop: https://6665.eu.org"
 
 RELEASE_NOTES_TEXT = """自动游戏解放双手支持一下功能
 皇者争锋
